@@ -1,0 +1,38 @@
+Manifest-Version: 1.0
+
+Name: META-INF/com/android/build/gradle/app-metadata.properties
+SHA-256-Digest: IWuWJTohOnH5zKgaIdz+rCElGP4go9qEOAZ3pAZ1vng=
+
+Name: classes.dex
+SHA-256-Digest: tIIx743evmIgL0ksruMhIvaZEtPpos9WHr6MqgFpmYg=
+
+Name: classes2.dex
+SHA-256-Digest: /tau21xX1J2x8E9532vbeFmwSuvodfGLmZp8DElOjGw=
+
+Name: classes3.dex
+SHA-256-Digest: 3BQefIiLMH4hlDOHDtYFj5oZYfBvQmeembIHVZ3vAdU=
+
+Name: assets/index-1.html
+SHA-256-Digest: yUfdsEDsrs6fPaVlpUNXoyEyAXVLrDifUeGd0jGJDo8=
+
+Name: assets/index.html
+SHA-256-Digest: yUfdsEDsrs6fPaVlpUNXoyEyAXVLrDifUeGd0jGJDo8=
+
+Name: assets/script.js
+SHA-256-Digest: bc4h+YIpNTK1NKOtUii5XANMFgWA/czqzyC1+td3PH8=
+
+Name: assets/style.css
+SHA-256-Digest: mhQgyjdiXqcWWfZZh0CkaKF6oA82Kc3wkxtques1e3o=
+
+Name: AndroidManifest.xml
+SHA-256-Digest: VFhRcDTGRut9t5b3/uC5Q5UVwiL3R5wQ7fNph35favc=
+
+Name: res/drawable/app_icon.png
+SHA-256-Digest: wkfj+7QRB388NmdAXYs1GUjZFwz86HwZKVRJmsVWPoM=
+
+Name: res/layout/activity_main.xml
+SHA-256-Digest: qULBPbA09qZ/K4wbfV7uhZbNysRNxazTY5NYhWHjZF8=
+
+Name: resources.arsc
+SHA-256-Digest: KfnFMf1ObTUjV4HoGt6yzsgaEmzcUuGl96nScoliMIc=
+
